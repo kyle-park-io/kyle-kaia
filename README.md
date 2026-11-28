@@ -298,7 +298,7 @@ pnpm run lint
 
 ## 라이선스
 
-MIT License
+[MIT](LICENSE)
 
 ## 지원
 
